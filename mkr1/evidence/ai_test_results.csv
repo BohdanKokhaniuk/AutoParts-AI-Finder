@@ -1,0 +1,7 @@
+﻿article,expected,ai_response,correct,final_status,fallback_used,time_sec
+21111AA007,A,A,True,A,False,3.84
+0446542130,A,B,False,A,True,3.6
+8871160470,B,A,False,B,True,2.85
+3565065J21,B,A,False,B,True,2.49
+0446542070,C,B,False,C,True,2.57
+4570060052,B,A,False,B,True,4.26

@@ -1,0 +1,7 @@
+﻿article,original_brand,original_price,original_stock,total_offers,available_candidates,candidate_article,candidate_brand,candidate_price,price_difference,difference_percent,warning,source_file,processing_time_sec
+21111AA007,Subaru,101.2,6,11,1,GWSU12A,GMB,27.81,73.39,72.52,Сумісність деталей не підтверджено.,sample_01.txt,0.0065
+0446542130,Toyota,114.84,6,17,2,ORT0446542070,ORIENT SPARE PARTS,11.34,103.5,90.13,Сумісність деталей не підтверджено.,sample_02.txt,0.0117
+8871160470,Toyota,171.75,6,5,0,,,,,,Сумісність деталей не підтверджено.,sample_03.txt,0.005
+3565065J21,Suzuki,113.33,8,3,0,,,,,,Сумісність деталей не підтверджено.,sample_04.txt,0.0048
+0446542070,Toyota,78.38,0,27,6,862,Axios,11.0,67.38,85.97,Сумісність деталей не підтверджено.,sample_05.txt,0.0054
+4570060052,Toyota,192.9,45,4,0,,,,,,Сумісність деталей не підтверджено.,sample_06.txt,0.0048
